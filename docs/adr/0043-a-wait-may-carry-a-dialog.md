@@ -12,7 +12,7 @@ An entry is `{text, record}`. `text` is what the person answers. `record` is the
 
 On `proposing`, each open item under `## Open questions` in `proposal.md`. The record is `sdd thread open <pull> <file> <line> 'sdd:layer=proposal → proposing <answer>'`. Plan publishes those items, so the line is on the pull.
 
-On `designing`, each open item under `## Open decisions` in `design.md`. The record is `sdd thread open <pull> <file> <line> 'sdd:layer=design → designing <answer>'`. A design that was published with the item still open has the line. Two stops write the item and do not publish: a question copied from the init block, and a missing command. Those lines are not on the pull, so they are not this dialog. They stay a stopping wait, and the person fills the init block.
+On `designing`, each open item under `## Open decisions` in `design.md`. The record is `sdd thread open <pull> <file> <line> 'sdd:layer=design → designing <answer>'`. A design that was published with the item still open has the line. Two stops write the item and do not publish: a question copied from `sdd.questions`, and a missing command. Those lines are not on the pull, so they are not this dialog. They stay a stopping wait, and the person fills `sdd.questions` or the missing command in `sdd.testenv`.
 
 An item that already has a thread is not listed. A proposal or design thread is that layer's action, and the poll returns `improve-proposal` or `improve-design` before this wait. The chat's thread is what that poll already takes. Fix thread records the answer and checks the item. The poll keeps waiting until the item is checked.
 

@@ -124,7 +124,7 @@ A code repair SHALL write that scenario's test red on the remark's example, then
 
 An approach sentence that names an observation no scenario names, or that contradicts a scenario, SHALL be a hand-off to `spec`. The step SHALL NOT publish and SHALL NOT move `sdd-absorbed`.
 
-An init-block `Open questions:` list, or a repository with no one-file command or no layer command, SHALL be written as an unchecked Open decisions item. The step SHALL NOT publish.
+A `sdd.questions` line, or `sdd.testenv` with no `single` or no `layer`, SHALL be written as an unchecked Open decisions item. The step SHALL NOT publish.
 
 #### Scenario: An approach sentence with no scenario hands off to spec
 
@@ -133,7 +133,7 @@ An init-block `Open questions:` list, or a repository with no one-file command o
 
 #### Scenario: An init question is written as an open decision
 
-- **WHEN** the init block lists `Open questions:`, or the repository has no one-file command or no layer command
+- **WHEN** `sdd.questions` lists a line, or `sdd.testenv` has no `single` or no `layer`
 - **THEN** the design step writes an unchecked Open decisions item and does not publish
 
 ### Requirement: Implement hands off a task it cannot carry

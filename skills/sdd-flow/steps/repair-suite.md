@@ -18,7 +18,7 @@ Run the layer command once for this change. Fix one red file the run names, then
 
 ## Steps
 
-1. Run the layer command from the boundary once. Run the fast suite once when the boundary names it. Run the type check once when the boundary names it. Keep each command's own status, as § Once says. Do not invent a command.
+1. Run the layer command from the boundary once. Run the type check once when the boundary names it. Keep each command's own status, as § Once says. Do not invent a command.
 2. Both green and the tree unchanged: do not commit. The review below publishes, with no commit.
 3. A red layer command: one edit of the file the run named, including a file no card names. A `missing` or `outside` line that names a triple of this change lands on that spec's test file. `near` alone is not a Hand-off. Run the one-file command until it exits 0, then run the layer command once more. A second red layer command: Hand-off to `code`. Do not run it a third time. A coverage gap outside this task is a Hand-off to `code`, not a success. A thread open that exits non-zero: Wait (§ Wait), naming that file and the exit. Do not open a thread on another file.
 4. A red type check after a green layer command: one edit of the file the type error names, including a file no card names. Run the type check once more. A second red type check: Hand-off to `code` on that file.

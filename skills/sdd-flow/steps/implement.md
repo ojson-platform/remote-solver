@@ -28,7 +28,7 @@ A file the task does not name stays unread and unedited, including other changes
 2. One commit covers one `tasks/<id>.md` card. Scenarios from two Requirements on that card: split `tasks.md` in its own commit and keep the scenario links. Publish after that commit and end the run.
 3. **Implement the task.** For each scenario the task names, do 3.1 and then 3.2 before the next scenario. The substeps still hold. One commit covers the whole task.
    3.1 **Write the test red.** The test file is the path in `## Proof`. The test name contains this scenario's title. The test observes only what `## Proof` says. Run the one-file command from `## Proof`. Red is the test whose name contains this scenario's title failing on its assertion or on behavior that is not there yet. Exit 0, a test file that does not load, or a run that collects no test is not red on its assertion: § Once. Do not edit a file from `## Source` before the command is red.
-   3.2 **Edit source code** only as `## Source` says, and only enough for this scenario. Run the one-file command from the card. It exits 0 before the next scenario. Do not run the layer command, the fast suite, or the type check in this step. A coverage gap outside this task is not a success and is not fixed in this step.
+   3.2 **Edit source code** only as `## Source` says, and only enough for this scenario. Run the one-file command from the card. It exits 0 before the next scenario. Do not run the layer command or the type check in this step. A coverage gap outside this task is not a success and is not fixed in this step.
 4. Check this task's `- [x]` only. One commit naming `<id>`. Publish (`CONTEXT.md`). When source or tests from the task are in the commit, focus with marker `sdd:focus:code`. Mirror: `Tasks`.
 
 ## Check
@@ -37,7 +37,7 @@ A file the task does not name stays unread and unedited, including other changes
 - The code adds no behavior outside `## Source`
 - The checkbox lands in the same commit as the code
 - A coverage gap for a scenario this task does not name is not fixed in this step
-- The slice does not run the layer command, the fast suite, or the type check
+- The slice does not run the layer command or the type check
 
 ## Stop
 

@@ -139,6 +139,8 @@ spec('step-handoff', () => {
       const body = step('design.md');
       assert.match(body, /write each question as an unchecked item under `## Open decisions`/);
       assert.match(body, /write one unchecked item under `## Open decisions` that names the missing command/);
+      assert.match(body, /Read `sdd\.testenv` in `openspec\/config\.yaml`/);
+      assert.match(body, /Do not read these commands from `AGENTS\.md`/);
       assert.match(body, /Do not publish/);
     });
   });

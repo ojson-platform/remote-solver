@@ -1,0 +1,13 @@
+schema: spec-driven
+
+sdd:
+  base: trunk
+  queues:
+    - name: Sandcastle
+      description: The queue this session drives
+  testenv:
+    single: sdd test <test-file>
+    layer: sdd test
+    type-check: sdd test:types
+    trace: none
+    test-path: beside the source

@@ -12,3 +12,10 @@ sdd:
   queues:
     - name: remote-solver
       description: Cycles in this repository
+  commit-message: "One English sentence that says why. No ticket prefix."
+  testenv:
+    single: pnpm test -- <test-file> -t <titles>
+    layer: pnpm test
+    type-check: pnpm run test:types
+    trace: "@ojson/spec-coverage"
+    test-path: src/**/*.test.ts
